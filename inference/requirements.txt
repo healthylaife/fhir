@@ -7,7 +7,7 @@ scipy==1.15.3
 matplotlib==3.10.9
 # torch 2.2.0 had 24 known vulnerabilities, among them torch.load running code (CVE-2025-32434); fixed in 2.13+.
 # The container installs the CPU-only build (see Dockerfile).
-torch==2.14.1
+torch==2.16.0
 # Pinned above what matplotlib and torch would pull in, to get security fixes (pillow 12.3.0: 42 known
 # vulnerabilities; filelock 4.2.1: 30, all fixed by 4.3.0). These versions need Python 3.11+; the container uses Python 3.12.
 pillow==13.0.0
