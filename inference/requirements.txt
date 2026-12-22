@@ -11,7 +11,7 @@ torch==2.14.1
 # Pinned above what matplotlib and torch would pull in, to get security fixes (pillow 12.3.0: 42 known
 # vulnerabilities; filelock 4.1.0: 17). Both fixed versions need Python 3.11+; the container uses Python 3.12.
 pillow==13.0.0
-filelock==4.2.1
+filelock==4.7.0
 # torch pulls in setuptools; 78.1.0 had 5 known vulnerabilities.
 setuptools==84.2.1
 # Production WSGI server used in the container (does not run on Windows; use `python main.py` there).
