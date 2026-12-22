@@ -4,7 +4,7 @@ fhirclient==4.4.0
 pandas==2.3.3
 numpy==1.26.4
 scipy==1.15.3
-matplotlib==3.10.9
+matplotlib==3.11.2
 # torch 2.2.0 had 24 known vulnerabilities, among them torch.load running code (CVE-2025-32434); fixed in 2.13+.
 # The container installs the CPU-only build (see Dockerfile).
 torch==2.14.1
