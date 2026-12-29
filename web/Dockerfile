@@ -1,7 +1,7 @@
 # GrowSmart web pages (static files). TLS is expected at Nemours' web server / reverse proxy in front of this;
 # to serve HTTPS directly, mount a certificate and set GROWSMART_TLS_CERT / GROWSMART_TLS_KEY.
 # Python 3.8 (used before) is end-of-life and no longer gets security fixes.
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
